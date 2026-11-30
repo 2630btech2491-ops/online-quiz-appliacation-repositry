@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quizora | Play & Learn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Quizora home">
+        <span class="brand-mark">Q</span>
+        <span>quizora<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="top-actions">
+        <button class="icon-btn" id="theme-btn" title="Toggle theme">☾</button>
+        <span class="pill"><span class="live-dot"></span> Quick challenge</span>
+      </div>
+    </header>
+
+    <section id="welcome-screen" class="panel welcome">
+      <div class="welcome-copy">
+        <span class="eyebrow">✦ A little knowledge goes a long way</span>
+        <h1>Make your<br><span>mind sparkle.</span></h1>
+
+        <p>
+          Take a fun general-knowledge quiz across geography,
+          science, history, sports and more. No coding questions—
+          just curiosity.
+        </p>
+
+        <div class="stats-row">
+          <div><strong>15</strong><small>Questions</small></div>
+          <div><strong>10 min</strong><small>Suggested time</small></div>
+          <div><strong>5</strong><small>Categories</small></div>
+        </div>
+
+        <button class="primary-btn" id="start-btn">
+          Start the quiz <span>→</span>
+        </button>
+      </div>
+
+      <div class="welcome-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="floating-card card-star">✦</div>
+        <div class="floating-card card-bulb">💡</div>
+        <div class="quiz-cube"><span>?</span></div>
+        <div class="floating-card card-globe">🌍</div>
+        <div class="floating-card card-trophy">🏆</div>
+        <div class="art-caption">Curiosity looks good on you.</div>
+      </div>
+    </section>
+
+    <section id="quiz-screen" class="panel quiz-panel hidden">
+      <div class="quiz-head">
+        <div>
+          <span class="eyebrow">GENERAL KNOWLEDGE</span>
+          <h2>Let’s play!</h2>
+        </div>
+
+        <div class="timer-box">
+          <span>◷</span>
+          <strong id="timer">10:00</strong>
+        </div>
+      </div>
+
+      <div class="progress-meta">
+        <span id="progress-label">Question 1 of 15</span>
+        <span id="progress-percent">7%</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress-bar"></div>
+      </div>
+
+      <div class="category-row">
+        <span id="category-tag" class="category-tag">🌍 Geography</span>
+        <span id="answered-count">0 answered</span>
+      </div>
+
+      <h3 id="question-text" class="question-text"></h3>
+
+      <div id="answers" class="answers"></div>
+
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+
+      <div class="quiz-controls">
+        <button class="secondary-btn" id="prev-btn">← Previous</button>
+        <div class="dots" id="question-dots"></div>
+        <button class="primary-btn" id="next-btn">Next <span>→</span></button>
+      </div>
+    </section>
+
+    <section id="result-screen" class="panel result-panel hidden">
+      <div class="result-icon" id="result-icon">🏆</div>
+      <span class="eyebrow">QUIZ COMPLETE</span>
+      <h2 id="result-title">Brilliant work!</h2>
+      <p id="result-subtitle">You gave it your best.</p>
+
+      <div class="score-ring" id="score-ring">
+        <div>
+          <strong id="final-score">0/15</strong>
+          <small>Correct</small>
+        </div>
+      </div>
+
+      <div class="result-stats">
+        <div><strong id="correct-stat">0</strong><span>Correct</span></div>
+        <div><strong id="wrong-stat">0</strong><span>Incorrect</span></div>
+        <div><strong id="percent-stat">0%</strong><span>Accuracy</span></div>
+      </div>
+
+      <div class="result-buttons">
+        <button class="primary-btn" id="review-btn">
+          Review answers <span>→</span>
+        </button>
+        <button class="secondary-btn" id="restart-btn">Play again ↻</button>
+      </div>
+
+      <div id="review-list" class="review-list hidden"></div>
+    </section>
+
+    <footer>
+      <span>Made for curious minds</span>
+      <span>✦ Keep learning</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
